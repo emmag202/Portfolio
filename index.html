@@ -13,7 +13,7 @@
     .hero-art{position:relative;min-height:310px;display:grid;place-items:center}.sun{position:absolute;width:250px;height:250px;border-radius:50%;background:var(--green);right:24px;top:24px}.orbit{position:absolute;width:300px;height:190px;border:1px solid #7b8c50;border-radius:50%;transform:rotate(-28deg)}.note{position:absolute;padding:15px 18px;background:var(--white);border:1px solid var(--line);box-shadow:5px 6px 0 var(--ink);font:1.05rem var(--serif)}.note.one{top:54px;left:2px;transform:rotate(-7deg)}.note.two{right:0;bottom:34px;transform:rotate(5deg);background:var(--blue)}.asterisk{position:absolute;left:35%;top:38%;color:var(--orange);font-size:4.4rem;line-height:1}
     section{padding:68px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}h2{margin:0;font:500 clamp(2.2rem,4vw,3.4rem)/1 var(--serif);letter-spacing:-.045em}.section-head p{max-width:380px;margin:0;color:var(--muted)}
     .project{margin:0 0 22px;padding:26px;border:1px solid var(--line);background:var(--white);border-radius:18px}.project.dino{background:#edf3e1}.project.data{background:#f0ecfb}.project.shop{background:#fff0e9}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.number{font:1.1rem var(--serif);color:var(--muted)}.tag{border:1px solid #bfc5b8;border-radius:99px;padding:5px 10px;font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.project h3{margin:24px 0 8px;font:500 2rem/1.05 var(--serif);letter-spacing:-.035em}.project p{color:var(--muted);margin:0 0 18px;max-width:700px}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.gallery.single{grid-template-columns:1fr}.gallery figure{margin:0;min-width:0}.gallery img{display:block;width:100%;height:auto;border:1px solid #d9dcd2;border-radius:10px;background:white}.gallery figcaption{padding:7px 2px 0;color:var(--muted);font-size:.8rem}.data-gallery{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin:20px 0}.data-gallery figure{display:flex;flex-direction:column;justify-content:center;margin:0;padding:12px;background:white;border:1px solid var(--line);border-radius:10px}.data-gallery img{display:block;max-width:100%;max-height:320px;margin:auto;object-fit:contain}.data-gallery figcaption{margin-top:8px;color:var(--muted);font-size:.8rem}.project-links{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px}.text-link{font-weight:700;text-decoration-thickness:1px;text-underline-offset:4px}.role-line{margin-top:4px;color:#55633b;font-size:.88rem;font-weight:700}.disclosure{color:var(--muted);font-size:.82rem}
-    .project.ryde{background:#e9efff}.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.insight{padding:17px;background:var(--white);border:1px solid var(--line);border-radius:12px}.insight strong{display:block;margin-bottom:7px;font:500 1.15rem/1.15 var(--serif)}.insight p{margin:0;font-size:.9rem}.status-note{padding:13px 15px;background:#fff8d7;border-radius:10px;color:#4e503f;font-size:.87rem}
+    .project.ryde{background:#e9efff}.project.srca{background:#e5f3ef}.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.insight{padding:17px;background:var(--white);border:1px solid var(--line);border-radius:12px}.insight strong{display:block;margin-bottom:7px;font:500 1.15rem/1.15 var(--serif)}.insight p{margin:0;font-size:.9rem}.status-note{padding:13px 15px;background:#fff8d7;border-radius:10px;color:#4e503f;font-size:.87rem}
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.about-grid p{color:var(--muted)}.about-grid p:first-child{margin-top:0;font-size:1.12rem;color:var(--ink)}.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.skill-list span{padding:8px 12px;border-radius:99px;background:#e7e9e1;font-size:.85rem}.school-card{margin-top:26px;padding:22px;background:var(--blue);border-radius:14px}.school-card strong{display:block;margin-bottom:4px}.contact{display:flex;justify-content:space-between;align-items:end;gap:30px;padding-bottom:84px}.contact p{color:var(--muted);max-width:440px}footer{padding:20px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}
     @media(max-width:720px){.wrap{width:min(100% - 32px,560px)}header{align-items:flex-start;flex-direction:column;gap:14px}nav{flex-wrap:wrap;gap:17px}.hero{grid-template-columns:1fr;gap:16px;padding:56px 0 42px}.hero-art{min-height:240px}.sun{width:190px;height:190px;right:15%;top:10px}.orbit{width:245px;height:150px}.note.one{left:8%;top:27px}.note.two{right:7%;bottom:16px}.section-head{display:block}.section-head p{margin-top:12px}.project{padding:20px}.gallery,.data-gallery,.insight-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr;gap:20px}.contact{display:block}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
@@ -39,8 +39,20 @@
     <section id="work">
       <div class="section-head"><h2>Selected work</h2><p>Projects where I bring together design, development, data, and creativity.</p></div>
 
+      <article class="project srca">
+        <div class="project-top"><span class="number">01 / Team project · 4-day sprint</span><span class="tag">Full-Stack + Offline PWA</span></div>
+        <h3>Solomon Rise &amp; Care Association</h3>
+        <p>Our team built a public website and a mobile-first field app for a charitable organization in the Solomon Islands. We had four days to build it, and each teammate contributed about 40 hours. The site shares SR&amp;C’s programs and impact, while the field app lets staff save updates offline and sync them when they reconnect.</p>
+        <div class="role-line">Team project · ~40 hours per person · Node.js, Express, PostgreSQL, EJS, PWA</div>
+        <div class="gallery">
+          <figure><img src="srca-homepage.png" alt="Solomon Rise &amp; Care Association homepage showing its mission and community programs" loading="lazy"><figcaption>Public website for the organization and its programs</figcaption></figure>
+          <figure><img src="srca-field-app.png" alt="Mobile field app showing an offline-ready daily checklist for field staff" loading="lazy"><figcaption>Mobile field app for daily work and project updates</figcaption></figure>
+        </div>
+        <div class="project-links"><a class="text-link" href="https://github.com/msaku3/2026F-INTEX" target="_blank" rel="noreferrer">View the project repository ↗</a></div>
+      </article>
+
       <article class="project ryde">
-        <div class="project-top"><span class="number">01 / Team project · In progress</span><span class="tag">UX Planning + Testing</span></div>
+        <div class="project-top"><span class="number">02 / Team project · In progress</span><span class="tag">UX Planning + Testing</span></div>
         <h3>BYU Ryde</h3>
         <p>A shuttle app prototype that helps BYU students explore routes, stops, and scheduled departures. Our team planned the experience in Figma and used AI-assisted tools to create and revise the website prototype.</p>
         <div class="role-line">My focus: product brainstorming, Figma planning, prototype testing, and design feedback</div>
@@ -54,7 +66,7 @@
       </article>
 
       <article class="project dino">
-        <div class="project-top"><span class="number">02 / Personal project</span><span class="tag">Design + Front-End</span></div>
+        <div class="project-top"><span class="number">03 / Personal project</span><span class="tag">Design + Front-End</span></div>
         <h3>Emma G Dino Adventures</h3>
         <p>A playful multi-page website for my original dinosaur characters. Visitors can meet the crew, read their stories, and take a personality quiz.</p>
         <div class="role-line">My role: Design and front-end development · HTML, CSS, JavaScript</div>
@@ -66,7 +78,7 @@
       </article>
 
       <article class="project data">
-        <div class="project-top"><span class="number">03 / Startup Bootcamp</span><span class="tag">Data Analysis</span></div>
+        <div class="project-top"><span class="number">04 / Startup Bootcamp</span><span class="tag">Data Analysis</span></div>
         <h3>DineMind AI</h3>
         <p>Data analysis work supporting an early-stage startup project. I used SQL to clean and analyze data, identify outliers, and support business decisions, then used Excel visualizations to communicate key metrics.</p>
         <div class="role-line">My role: Data cleaning and analysis · SQL, Excel</div>
@@ -78,7 +90,7 @@
       </article>
 
       <article class="project shop">
-        <div class="project-top"><span class="number">04 / Creative business</span><span class="tag">Entrepreneurship</span></div>
+        <div class="project-top"><span class="number">05 / Creative business</span><span class="tag">Entrepreneurship</span></div>
         <h3>Emma G Dino Doodles Shop</h3>
         <p>I create and sell original dinosaur artwork through an online storefront. I use customer surveys and social media feedback to understand product preferences and guide marketing.</p>
         <div class="role-line">My role: Original artwork, storefront, marketing, and customer feedback</div>
